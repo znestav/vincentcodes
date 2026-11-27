@@ -112,3 +112,12 @@ LinkedIn: www.linkedin.com/in/vincent-waweru-146037369
 Portfolio: https://github.com/znestav/vincent-waweru-portfolio
 
 Develop. Learn. Analyse. Refine.
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=znestav&show_icons=true&theme=dark&hide_border=true&include_all_commits=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=znestav&layout=compact&theme=dark&hide_border=true" height="165" />
+</p>
