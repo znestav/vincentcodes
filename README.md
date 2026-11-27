@@ -1,21 +1,110 @@
-I am a Computer Science student at Kisii University. I am passionate about applying my knowledge to build and solve real world issues using technology.
+Vincent Waweru
 
-I have undertaken personal projects which allow me to explore various areas of software such as front-end, back-end, databases, security and further afield.
+Full Stack Developer
 
-Current projects I am working on include:
+As a Computer Science student at Kisii University I am passionate about both software development and using it to solve real world problems. I is also keen to further develop my engineering skills during this process
 
-K.MAGIC NEXUS – a sales and retail system, encompassing features such as stock control, business processes, security and the use of new web based technologies.
+I enjoy developing software and am involved in many areas of the development process such as UI, application functionality, API development, database and application deployment.
 
-GLOWTH MIND – an AI enabled content design tool and which encompasses areas such as generative AI, software development, APIs and content design.
+I seek to utilise, and innovate within, my knowledge of various technologies to develop software and then analyse and refine my solutions.
 
-Student Registration App – An Android app that includes a back-end API and utilises Microsoft SQL Server. This has allowed me to investigate areas including android development, back-end interaction and relational databases.
+Projects
 
-Areas I am keen to explore within technology include full-stack, back-end, AI, databases, automation and system design.
+K.MAGIC NEXUS
 
-Whilst I enjoy designing and building technology, I am also interested in analysing why technology is designed as it is and how it can be made robust. Furthermore, I like to investigate how software can be further enhanced by implementing good testing, troubleshooting and design practices.
+Retail Management & POS
 
-I continue to enhance my technological knowledge, engage in personal projects and share my experiences. I also seek out others who are investigating exciting technological areas.
+An application which aims to help manage and facilitate a number of aspects of a business including sales, stock and processes.
 
-I am available for graduate and junior roles within software engineering, to undertake joint technology projects and to participate in and/or support innovative engineering groups, both by learning from and adding to their expertise.
+- Development of retail related functionality.
 
-GitHub: https://github.com/znestav
+- Incorporation of authentication, database and application functionality.
+
+- Investigation into the development of an enterprise level, multi business application.
+
+Tech: Next.js, Typescript, React, Supabase, PostgreSQL
+
+GLOWTH MIND
+
+AI enabled content creation
+
+An application which investigates the use of generative AI to support individuals in creating compelling social media content and following defined content creation processes.
+
+- Addition of AI enabled content creation features.
+
+- Development of contemporary application UIs and APIs.
+
+- Investigation of automated and AI supported creative and/or product functionality.
+
+Tech: Next.js, Typescript, React, AI APIs
+
+Student Registration
+
+Android App & API
+
+An application for student registration and with a supporting API and Microsoft SQL Server database.
+
+- Creation of registration and login Android application features.
+
+- Mobile application linkage to backend.
+
+- Backend and relational database functionality.
+
+Tech: Android, Java, XML, Node.js, Express, Microsoft SQL Server
+
+Developer Portfolio
+
+Personal Portfolio
+
+A site which highlights my work, development experience, skills and persona.
+
+Tech: Next.js, Typescript, React, Supabase
+
+Technologies & Tools
+
+Languages
+
+JavaScript, Typescript & SQL, Java.
+
+Front End
+
+React, Next.js, HTML, CSS, Tailwind CSS
+
+Back End
+
+Node.js, Express and REST APIs
+
+Databases
+
+PostgreSQL, Microsoft SQL Server and Supabase.
+
+Tools
+
+Git, GitHub, VS Code and Android Studio.
+
+Current Interests
+
+Continued development of full stack software and tangible software solutions.
+
+Further development of back-end engineering and database design.
+
+Investigation into software architecture, testing and application security.
+
+Investigation into the use of, and automation via, AI.
+
+Further development of analytical and core computer science skills.
+
+Engagement with and knowledge sharing within the developer community.
+
+Let’s connect
+
+I am keen to undertake software engineering internships, engage in team based work, make open source contributions and both mentor and be mentored. I am also interested in working with others to develop impactful technology.
+
+GitHub: @znestav https://github.com/znestav
+
+LinkedIn: www.linkedin.com/in/vincent-waweru-146037369
+
+
+Portfolio: Visit my portfolio YOUR_PORTFOLIO_URL
+
+Develop. Learn. Analyse. Refine.
