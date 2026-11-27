@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/profile-banner.png" alt="Vincent Waweru - Full-Stack Developer" width="100%" />
+</p>
+
 Vincent Waweru
 
 Full Stack Developer
