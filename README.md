@@ -105,6 +105,6 @@ GitHub: @znestav https://github.com/znestav
 LinkedIn: www.linkedin.com/in/vincent-waweru-146037369
 
 
-Portfolio: Visit my portfolio YOUR_PORTFOLIO_URL
+Portfolio: https://github.com/znestav/vincent-waweru-portfolio
 
 Develop. Learn. Analyse. Refine.
