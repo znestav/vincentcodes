@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="YOUR_IMAGE_LINK_HERE" width="100%" alt="Vincent Waweru - Developer Banner">
+</p>
+
 # Vincent Waweru
 
 ### Full-Stack Developer | Building Real-World Software
